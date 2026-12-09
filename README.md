@@ -50,10 +50,6 @@ On Mac/Linux, activate with `source .venv/bin/activate` instead.
 
 Then paste your OpenAI API key into the sidebar. You can get one at https://platform.openai.com/account/api-keys
 
-## What I changed from the original
-
-- Replaced the shut-down `gpt-3.5-turbo` model with `gpt-6-luna`
-- Added a system prompt that controls the assistant's behavior, sent only to the model and never shown in the chat
 
 ## What I learned
 
@@ -68,14 +64,6 @@ Then paste your OpenAI API key into the sidebar. You can get one at https://plat
   - `401 AuthenticationError`: invalid API key
 - **Setup on Windows:** virtual environments, activating with `.venv\Scripts\activate`, and avoiding OneDrive folders for Git projects
 
-## Next improvements
-
-- [ ] Stream responses word by word
-- [ ] Show token usage and cost per message
-- [ ] Model selector dropdown
-- [ ] Clear-chat button
-- [ ] Version using the Anthropic (Claude) API
-
 ## Learning roadmap
 
 1. **LLM APIs: basic chatbot** ← *this project*
@@ -86,6 +74,3 @@ Then paste your OpenAI API key into the sidebar. You can get one at https://plat
 6. Evaluations: measure agent reliability
 7. Multi-agent systems: a team of research agents
 
-## Credits
-
-Based on [streamlit/llm-examples](https://github.com/streamlit/llm-examples) (Apache 2.0 license).
